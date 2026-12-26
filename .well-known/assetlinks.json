@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.lvstudio.learnmarathi",
-    "sha256_cert_fingerprints": ["D8:52:D3:7A:19:02:DE:61:DA:1F:21:D8:39:D5:0E:BB:8B:96:4E:88:19:95:38:5D:00:F0:78:86:11:52:C7:CB"]
+    "sha256_cert_fingerprints": ["DA:90:E9:4A:9F:BE:0D:FF:BA:E7:EB:F0:64:34:3E:23:18:AE:37:85:1D:B9:63:03:E1:1E:EA:06:5A:C7:FF:61"]
   }
 }]
