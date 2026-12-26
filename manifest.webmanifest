@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Learn Marathi 2.0 – Free from English",
+  "short_name": "Learn Marathi",
+  "description": "Learn spoken Marathi with practical lessons, everyday phrases and conversations.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#e87524",
+  "categories": [
+    "education",
+    "language"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
