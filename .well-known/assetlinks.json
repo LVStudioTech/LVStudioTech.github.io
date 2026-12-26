@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.lvstudio.learnmarathi",
+    "sha256_cert_fingerprints": ["D8:52:D3:7A:19:02:DE:61:DA:1F:21:D8:39:D5:0E:BB:8B:96:4E:88:19:95:38:5D:00:F0:78:86:11:52:C7:CB"]
+  }
+}]
